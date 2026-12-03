@@ -1,0 +1,8 @@
+{
+  "name": "Remix Brand Builder",
+  "description": "Describe a product and generate consistent, people-free brand imagery across billboards, newspapers, social posts, and other mediums using Nano-Banana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
